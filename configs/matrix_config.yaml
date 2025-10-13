@@ -1,0 +1,3 @@
+type: quadratic
+data: ./data/guidance/
+beta: 0.1

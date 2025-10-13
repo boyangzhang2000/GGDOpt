@@ -1,0 +1,7 @@
+dim: 16
+resnet_block_groups: 8
+conditional: True
+conditional_dim: 1
+input_dim: 1
+add_mlp: False
+model_path: models/ckpt.pth
